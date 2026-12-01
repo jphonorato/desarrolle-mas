@@ -4,7 +4,7 @@ Proyecto de audio educativo sobre indagación pedagógica y formación docente c
 
 ## Guion y storyboard
 
-- [Guion para grabar en tres voces](guion/desarrolle-mas.pdf) · [Archivo editable en Word](guion/desarrolle-mas.docx)
+- [Leer y editar el guion en Markdown](guion/desarrolle-mas.md) · [PDF para grabar](guion/desarrolle-mas.pdf) · [Copia en Word](guion/desarrolle-mas.docx)
 - [La duda](storyboard/01-la-duda.png)
 - [La profesora indaga](storyboard/02-la-profesora-indaga.png)
 - [El huerto](storyboard/03-el-huerto.png)
@@ -12,6 +12,10 @@ Proyecto de audio educativo sobre indagación pedagógica y formación docente c
 - [La próxima clase](storyboard/05-la-proxima-clase.png)
 
 ![La duda de un estudiante frente al cuaderno](storyboard/01-la-duda.png)
+
+## De dónde salió el proyecto
+
+En [Origen del proyecto](origen/README.md) están la pauta, las fuentes comentadas, las decisiones del guion, las referencias de dibujo y la primera versión de los recursos visuales.
 
 ## Montaje
 
