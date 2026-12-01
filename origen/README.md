@@ -4,7 +4,7 @@
 
 | Documento | Cuándo consultarlo |
 |---|---|
-| [Pauta de la evaluación](pauta.md) | Para comprobar qué pide la actividad y cuánto debe durar cada bloque. |
+| [Pauta íntegra en Markdown](pauta-original.md) · [Word original](pauta-original.docx) | Para consultar las instrucciones completas, los tiempos y la rúbrica. [Resumen de consulta rápida](pauta.md). |
 | [Fuentes académicas y oficiales](fuentes.md) | Para revisar qué idea se tomó de cada lectura y dónde entra en el episodio. |
 | [Decisiones del guion y del video](decisiones.md) | Para entender por qué se eligió el caso y cómo cambió la propuesta visual. |
 | [Referencias y diseño del storyboard](storyboard.md) | Para revisar la línea, el achurado, los personajes y los empalmes entre escenas. |

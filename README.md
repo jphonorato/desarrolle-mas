@@ -15,7 +15,7 @@ Proyecto de audio educativo sobre indagación pedagógica y formación docente c
 
 ## De dónde salió el proyecto
 
-En [Origen del proyecto](origen/README.md) están la pauta, las fuentes comentadas, las decisiones del guion, las referencias de dibujo y la primera versión de los recursos visuales.
+La [pauta íntegra en Markdown](origen/pauta-original.md) y el [Word original](origen/pauta-original.docx) reúnen las instrucciones y la rúbrica de la evaluación. En [Origen del proyecto](origen/README.md) están las fuentes comentadas, las decisiones del guion, las referencias de dibujo y la primera versión de los recursos visuales.
 
 ## Montaje
 

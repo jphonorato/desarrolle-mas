@@ -1,4 +1,6 @@
-# Pauta de la evaluación
+# Resumen de la pauta de evaluación
+
+Consulte la [pauta íntegra en Markdown](pauta-original.md) o el [Word original](pauta-original.docx) para revisar la redacción y la rúbrica completas.
 
 La pauta de la sección vespertina sitúa el trabajo en la **Unidad 3, Sujeto docente situado y transformador**. La evaluación vale el 30 % de la nota final de la actividad curricular. El Campus Virtual notificó la publicación del archivo el **18 de noviembre de 2026**. [Indicaciones en el Campus Virtual](https://ucsh.mrooms.net/mod/resource/view.php?id=1907236) · [Sección de la evaluación](https://ucsh.mrooms.net/course/section.php?id=272496)
 
