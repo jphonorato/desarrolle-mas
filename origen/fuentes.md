@@ -2,7 +2,8 @@
 
 | Fuente | Uso en el episodio |
 |---|---|
-| [CPEIP, *Investigación Acción*](https://www.cpeip.cl/wp-content/uploads/2022/03/Investigacion_accion-1.pdf) | Da la secuencia que sigue la profesora: delimita el problema, reúne evidencia, ensaya un cambio y vuelve a observar. Sirve para explicar la indagación como trabajo que se puede sostener con colegas. |
+| [CPEIP, *Investigación Acción*](documentos-base/investigacion-accion.pdf) | Orienta el ciclo de indagación del equipo docente. La p. 11 explica cómo puede incorporarse al Plan Local de Formación. |
+| [CPEIP, *Orientaciones para la elaboración del Plan Local de Formación* (2025)](documentos-base/orientaciones-plan-local-2025.pdf) | Da el marco institucional. La p. 8 del PDF explica cómo el plan puede sostener la indagación sobre la práctica docente. |
 | [Ley N.º 20.903 y Estatuto Docente, art. 18 B](https://www.bcn.cl/leychile/Navegar?idNorma=60439&idParte=9693663) | Ubica en el sistema chileno la formación que tiene lugar en la escuela. Permite hablar de reflexión sobre la práctica y retroalimentación entre docentes como parte del desarrollo profesional. |
 | [Marco para la Buena Enseñanza, descriptor 11.2](https://estandaresdocentes.mineduc.cl/wp-content/uploads/2023/06/MBE-2-1.pdf#page=62) | Fundamenta la decisión de indagar y revisar las creencias sobre la propia enseñanza, tanto de forma individual como colectiva. |
 | [Marco para la Buena Enseñanza, descriptor 9.4](https://estandaresdocentes.mineduc.cl/wp-content/uploads/2023/06/MBE-2-1.pdf#page=53) | Fundamenta el cambio en el comentario. La profesora indica qué parte del texto necesita trabajo y qué acción permitirá revisarla. |
