@@ -1,6 +1,12 @@
 # Qué aporta cada fuente
 
-| Fuente | Uso en el episodio |
+## Guion vigente
+
+Las [dos guías del CPEIP](documentos-base/README.md) fundamentan el método de investigación-acción y su lugar en el Plan Local de Formación. [Fernández y Johnson (2015)](https://doi.org/10.5027/psicoperspectivas-Vol14-Issue3-fulltext-626) ayudan a explicar cómo el docente produce conocimiento al estudiar su propia enseñanza.
+
+## Lecturas de la primera propuesta sobre reescritura en Lenguaje
+
+| Fuente | Uso en el episodio original |
 |---|---|
 | [CPEIP, *Investigación Acción*](documentos-base/investigacion-accion.pdf) | Orienta el ciclo de indagación del equipo docente. La p. 11 explica cómo puede incorporarse al Plan Local de Formación. |
 | [CPEIP, *Orientaciones para la elaboración del Plan Local de Formación* (2025)](documentos-base/orientaciones-plan-local-2025.pdf) | Da el marco institucional. La p. 8 del PDF explica cómo el plan puede sostener la indagación sobre la práctica docente. |

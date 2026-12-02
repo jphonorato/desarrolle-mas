@@ -1,26 +1,35 @@
-# ¿Qué significa «desarrolle más»?
+# ¿Qué quiso decir con «faltó claridad»?
 
-Proyecto de audio educativo sobre indagación pedagógica y formación docente continua. En una clase chilena de sexto básico, una profesora compara las reescrituras de su curso y revisa sus propios comentarios a partir de lo que encuentra.
+> **Colega** — Faltó claridad.
+>
+> **Profesor** — ¿Al explicar?
 
-## Guion y storyboard
+Un profesor de Historia de sexto básico cree que necesita explicar la tarea con más detalle. Una colega le muestra dos marcas en su cuaderno. El martes, él interrumpió dos veces el reparto de guías para aclarar la consigna. El jueves da la instrucción completa antes de entregar la primera hoja. Esta vez termina el reparto sin repetirla.
 
-- [Leer y editar el guion en Markdown](guion/desarrolle-mas.md) · [PDF para grabar](guion/desarrolle-mas.pdf) · [Copia en Word](guion/desarrolle-mas.docx)
-- [La duda](storyboard/01-la-duda.png)
-- [La profesora indaga](storyboard/02-la-profesora-indaga.png)
-- [El huerto](storyboard/03-el-huerto.png)
-- [Las dos reescrituras](storyboard/04-las-dos-reescrituras.png)
-- [La próxima clase](storyboard/05-la-proxima-clase.png)
+**[Leer el guion a tres voces](guion/desarrolle-mas.md)** · [PDF para ensayar o imprimir](guion/desarrolle-mas.pdf) · [Word editable](guion/desarrolle-mas.docx)
 
-![La duda de un estudiante frente al cuaderno](storyboard/01-la-duda.png)
+## La actividad
 
-## De dónde salió el proyecto
+El equipo prepara un audio educativo para la Unidad 3 de *Transformaciones Socioculturales en el Espacio Educativo* (UCSH, sección vespertina). El tema asignado es **indagación pedagógica y formación docente continua**. El episodio sigue lo que hace el profesor para investigar su propia enseñanza. Formula una pregunta, contrasta su recuerdo con las notas de la colega y decide qué cambiar en su próxima clase.
 
-La [pauta íntegra en Markdown](origen/pauta-original.md) y el [Word original](origen/pauta-original.docx) reúnen las instrucciones y la rúbrica de la evaluación. En [Origen del proyecto](origen/README.md) están las fuentes comentadas, las decisiones del guion, las referencias de dibujo y la primera versión de los recursos visuales.
+La evaluación pide un audio de 10 a 20 minutos, el guion con las intervenciones de cada integrante y una presentación al curso de hasta cinco minutos. La pauta y la rúbrica están disponibles en [Word original](origen/pauta-original.docx) y en [Markdown íntegro](origen/pauta-original.md).
 
-## Montaje
+## Para el ensayo
 
-La línea de tinta que sale de una escena empieza a dibujar la siguiente. Para probar el efecto, partan por el paso del margen del cuaderno al borde de la mesa. Ajusten la altura de la línea entre ambos encuadres antes de animarla.
+Asignen las voces de **conducción, profesor y colega** y sustituyan los tres nombres provisionales. La colega y el profesor abren el audio con el diálogo de arriba. Se presenta el equipo, se oye pasar una hoja y las dos voces repiten el intercambio antes de continuar la escena.
 
-## Cómo proponer un cambio
+| Bloque | Duración de referencia |
+|---|---:|
+| Introducción | 1:14 |
+| Desarrollo del tema | 5:22 |
+| Desafío pedagógico | 4:45 |
+| Reflexión sobre el rol docente | 3:31 |
+| Conclusión | 2:11 |
 
-Abra un *issue* para dejar una idea o señalar un problema. Para enviar una edición, abra un *pull request* e indique qué escena o parte del guion cambió y por qué.
+La lectura de prueba con voz sintetizada duró **17 min 03 s**. El tiempo definitivo depende de la interpretación y de las pausas del equipo.
+
+## Lecturas y antecedentes
+
+La [guía de investigación-acción del CPEIP](origen/documentos-base/investigacion-accion.pdf) orienta la comparación entre las dos clases. Las [orientaciones del Plan Local de Formación](origen/documentos-base/orientaciones-plan-local-2025.pdf) explican cómo la escuela puede organizar este trabajo. [Fernández y Johnson (2015)](https://doi.org/10.5027/psicoperspectivas-Vol14-Issue3-fulltext-626) aportan la perspectiva del profesor que investiga su propia enseñanza.
+
+El [storyboard del huerto](storyboard/) y sus [notas de diseño](origen/storyboard.md) pertenecen a la propuesta anterior, «¿Qué significa “desarrolle más”?». Se conservan como referencia del dibujo a tinta sobre grafito. Para revisar o proponer cambios al episodio vigente, trabaje sobre el [guion en Markdown](guion/desarrolle-mas.md).
